@@ -1,0 +1,36 @@
+GO-NETT — VERSION MULTIPAGE SEO
+================================
+
+Structure créée
+---------------
+- /index.html
+- /prestations/index.html
+- /prestations/entretien-bureaux/index.html
+- /prestations/nettoyage-fin-de-chantier/index.html
+- /prestations/nettoyage-immeubles-commerces/index.html
+- /prestations/nettoyage-tapis-moquettes-canapes/index.html
+- /prestations/remise-en-etat/index.html
+
+Optimisations intégrées
+-----------------------
+- titre SEO et méta-description uniques sur chaque page ;
+- un seul H1 par page ;
+- textes spécifiques à chaque prestation ;
+- fil d’Ariane ;
+- liens internes entre prestations ;
+- FAQ propre à chaque service ;
+- données structurées Schema.org Service, FAQPage et BreadcrumbList ;
+- sitemap.xml contenant les 7 pages ;
+- robots.txt ;
+- URLs propres grâce aux dossiers /prestations/.../ ;
+- configuration Netlify avec en-têtes de sécurité et cache des images.
+
+À modifier avant la mise en ligne
+---------------------------------
+1. Remplacer « https://votre-domaine.fr » dans sitemap.xml, robots.txt
+   et les données structurées des pages par le vrai domaine.
+2. Ajouter le SIRET, la forme juridique et l’hébergeur.
+3. Faire valider le périmètre exact de chaque prestation par GO-NETT.
+4. Ajouter plus tard des photos réelles, sans alourdir la page d’accueil.
+
+Pages créées : 7
